@@ -7,4 +7,4 @@ Coursework and final showcase repository for **ITAI 2374 (Robot Operating System
 - **[Showcase Script (`marmaduke_showcase.py`)](Marmaduke_Showcase/code/marmaduke_showcase.py):** Python control and interaction script for the final demonstration.
 
 ## Main Portfolio Hub
-- View my broader AI & Robotics portfolio on GitHub (`anikkamw`)[cite: 1].
+- View my broader AI & Robotics portfolio: [Anikka-Williams-AI-Portfolio](https://github.com/anikkamw/Anikka-Williams-AI-Portfolio).
