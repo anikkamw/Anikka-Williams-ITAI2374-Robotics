@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+.env
+secret.py
+*.mp4
+*.mov
+*.avi
+*.wav
