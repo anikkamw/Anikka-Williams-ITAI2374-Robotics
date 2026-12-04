@@ -12,3 +12,23 @@ Marmaduke is an interactive companion robot built on the SunFounder PiDog platfo
 1. Install dependencies from the repository root:
    ```bash
    pip install -r requirements.txt
+   ```
+   
+
+(Optional) Set OPENAI_API_KEY in your environment if using live LLM responses; otherwise the script uses its built-in local fallback replies.
+
+Run the showcase script:
+
+```python Marmaduke_Showcase/code/marmaduke_showcase.py```
+
+Enter or dictate cues (such as space, diagnostics, ball, or finale) at the prompt, or type quit / exit to stop.
+
+## Data & Media Notes
+No external training dataset is required to run marmaduke_showcase.py.
+
+Large video/audio files (Marmaduke_Final_Demo_MAX.mp4, .wav, .mp4) are excluded from Git via .gitignore, and demo audio gain/compression notes are kept with our project materials rather than uploaded as heavy media files in the repository.
+
+## What I Learned & Next Steps
+What I Learned: Testing under real battery and servo load catches stability risks early, keyboard/dictation fallback prevents live presentation stalls when mic recognition struggles, and clear communication + secondary options build realistic confidence in AI systems.
+
+Next Steps: Add visual/LED communication cues and softer motion options for accessibility, re-enable leg actions once the rear leg servo is repaired/replaced, and further improve microphone handling in noisy rooms.
